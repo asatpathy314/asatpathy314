@@ -1,20 +1,14 @@
-email: {lastname}(dot){firstname}001(at)gmail(dot)com
-
-## current project
-implementing a LLM inference engine from scratch in C++/CUDA. see [my project log](https://docs.google.com/document/d/16PuGofYMcJI3Zl0jg9U87r3PyTbQbtCliiFIbE_ZaM8/edit?usp=sharing) if you're interested.
-
 ## about me
+hi, i'm abhi.
 
-i'm a cs and math double major at uva (class of 2027). i really love solving puzzles of all kinds. i do work across a variety of different fields, everything from typical full-stack work at Forge (where i'm director of engineering) to replicating mech interp papers for my research role at uva.
+i'm a computer scientist and software engineer.
 
-i've published at emnlp 2024 and aaai 2026, and my current research is on calibrating work on introspective awareness in large language models.
+i'm spending this year interning at d_model, jane street, and ramp. after that, i'll either start my master's or pursue whatever opportunity best fits my interests.
 
-i used to be an avid ctf player and you may find some of my writeups in the archive on my blog and in my github repository graveyard. i still think they're really fun but other things are more interesting to me.
+what i care about most is working with old people, though over the past two years ai safety has taken up a larger and larger share of my attention.
 
-i'll be interning at google in sunnyvale this summer so if you're in the area feel free to send me an email and we can connect and grab a coffee.
+outside of work, i read all sorts of books and comics, leaning towards the fantastical when it's for fun.
 
-## past projects
+i also love to lift and swim, and i swam competitively for a number of years.
 
-1. [sparse malicious finetuning](https://github.com/asatpathy314/sparse-malicious-sft) - how small amounts of malicious supervised fine-tuning (SFT) can flip safety-aligned LMs from refusal to compliance. this result essentially got published in a much more robust form by anthropic while we were working on it, but it was still a fun project.
-2. [spmspmmul](https://github.com/asatpathy314/spmspmmul) - the code and writeup for how we wrote a really fast sparse-matrix multiplication kernel
-3. [zero-shot-realignment](https://github.com/asatpathy314/zero-shot-realignment) - we replicate the results from [here](https://arxiv.org/pdf/2506.11618) and [here](https://arxiv.org/pdf/2506.11613) onto `gemma-4-e4b-it` for the first time.
+email: {lastname}(dot){firstname}001(at)gmail(dot)com
